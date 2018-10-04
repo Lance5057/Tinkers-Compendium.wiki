@@ -1,0 +1,9 @@
+## [Home](https://github.com/Lance5057/Tinkers-Defense/wiki)
+
+## Materials
+    - [Quick Reference](https://github.com/Lance5057/Tinkers-Defense/wiki/Material-Quick-Reference)
+
+
+    - Vanilla Tinker Materials
+          - [Wood](https://github.com/Lance5057/Tinkers-Defense/wiki/Wood)
+          - [Stone](https://github.com/Lance5057/Tinkers-Defense/wiki/Stone)
