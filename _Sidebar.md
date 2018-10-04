@@ -10,3 +10,5 @@
 [Wood](https://github.com/Lance5057/Tinkers-Defense/wiki/Wood)
 
 [Stone](https://github.com/Lance5057/Tinkers-Defense/wiki/Stone)
+
+[Flint](https://github.com/Lance5057/Tinkers-Compendium/wiki/Flint)
