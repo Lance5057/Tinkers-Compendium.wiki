@@ -1,3 +1,5 @@
+Use Ctrl-F to quickly navigate this page!
+
 | Name             | Head          |         | Handle           |      | Extra            |     | Bow          |     | Shield           |    | Helm                 |      | Chest                |      | Legs                 |      | Feet                 |      |              | 
 |------------------|---------------|---------|------------------|------|------------------|-----|--------------|-----|------------------|----|----------------------|------|----------------------|------|----------------------|------|----------------------|------|--------------| 
 |                  | Durability:   | 0       | Modifier         | 0    | Extra Durability | 0   | Draw Speed   | 0   | Durability       | 0  | Rating               | 0    | Rating               | 0    | Rating               | 0    | Rating               | 0    |              | 
