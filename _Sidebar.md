@@ -1,7 +1,7 @@
 ## [Home](https://github.com/Lance5057/Tinkers-Defense/wiki)
 
-## Materials
 
+<details><summary>## Materials</summary>
 [Quick Reference](https://github.com/Lance5057/Tinkers-Defense/wiki/Material-Quick-Reference)
 
 
@@ -13,5 +13,7 @@
 [Stone](https://github.com/Lance5057/Tinkers-Defense/wiki/Stone)
 
 [Flint](https://github.com/Lance5057/Tinkers-Compendium/wiki/Flint)
+</p>
+</details>
 </p>
 </details>
