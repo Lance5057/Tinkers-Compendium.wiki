@@ -117,7 +117,7 @@
 
 [Frost Walker](https://github.com/Lance5057/Tinkers-Compendium/wiki/Frost_Walker)
 
-[Fire Walker](https://github.com/Lance5057/Tinkers-Compendium/wiki/Fire Walker)
+[Fire Walker](https://github.com/Lance5057/Tinkers-Compendium/wiki/Fire_Walker)
 
 [Glowing](https://github.com/Lance5057/Tinkers-Compendium/wiki/Glowing)
 
