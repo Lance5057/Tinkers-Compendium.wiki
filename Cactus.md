@@ -24,6 +24,8 @@ Getting hit hurts the attacker.
 _**Traits**_:
 
 **Peyote** - Randomly applies potion effects from a list.
+
 **Spiked** - Touching entities hurts them.
+
 **Pricked** - Small chance of hurting the player while moving.
 
