@@ -1,7 +1,7 @@
 ## [Home](https://github.com/Lance5057/Tinkers-Defense/wiki)
 
 
-## <summary>Materials</summary>
+## Materials
 
 [Quick Reference](https://github.com/Lance5057/Tinkers-Defense/wiki/Material-Quick-Reference)
 
@@ -60,5 +60,39 @@
 [Electrum](https://github.com/Lance5057/Tinkers-Compendium/wiki/Electrum)
 
 [Steel](https://github.com/Lance5057/Tinkers-Compendium/wiki/Steel)
+
+</details>
+
+## Modifiers
+
+<details><summary>All</summary>
+
+</details>
+
+<details><summary>Weapons</summary>
+
+</details>
+
+<details><summary>Tools</summary>
+
+</details>
+
+<details><summary>Armor</summary>
+
+</details>
+
+<details><summary>Head</summary>
+
+</details>
+
+<details><summary>Chest</summary>
+
+</details>
+
+<details><summary>Legs</summary>
+
+</details>
+
+<details><summary>Feet</summary>
 
 </details>
