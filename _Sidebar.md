@@ -1,20 +1,64 @@
 ## [Home](https://github.com/Lance5057/Tinkers-Defense/wiki)
 
 
-## <details><summary>Materials</summary>
-<p>
+## <summary>Materials</summary>
+
 [Quick Reference](https://github.com/Lance5057/Tinkers-Defense/wiki/Material-Quick-Reference)
 
-
 <details><summary>Vanilla Tinker Materials</summary>
-<p>
 
 [Wood](https://github.com/Lance5057/Tinkers-Defense/wiki/Wood)
 
 [Stone](https://github.com/Lance5057/Tinkers-Defense/wiki/Stone)
 
 [Flint](https://github.com/Lance5057/Tinkers-Compendium/wiki/Flint)
-</p>
-</details>
-</p>
+
+[Cactus](https://github.com/Lance5057/Tinkers-Compendium/wiki/Cactus)
+
+[Bone](https://github.com/Lance5057/Tinkers-Compendium/wiki/Bone)
+
+[Obsidian](https://github.com/Lance5057/Tinkers-Compendium/wiki/Obsidian)
+
+[Prismarine](https://github.com/Lance5057/Tinkers-Compendium/wiki/Prismarine)
+
+[Endstone](https://github.com/Lance5057/Tinkers-Compendium/wiki/Endstone)
+
+[Paper](https://github.com/Lance5057/Tinkers-Compendium/wiki/Paper)
+
+[Sponge](https://github.com/Lance5057/Tinkers-Compendium/wiki/Sponge)
+
+[Firewood](https://github.com/Lance5057/Tinkers-Compendium/wiki/Firewood)
+
+[Slime](https://github.com/Lance5057/Tinkers-Compendium/wiki/Slime)
+
+[Blue Slime](https://github.com/Lance5057/Tinkers-Compendium/wiki/Blue_Slime)
+
+[Knight Slime](https://github.com/Lance5057/Tinkers-Compendium/wiki/Knight_Slime)
+
+[Magma Slime](https://github.com/Lance5057/Tinkers-Compendium/wiki/Magma_Slime)
+
+[Netherrack](https://github.com/Lance5057/Tinkers-Compendium/wiki/Netherrack)
+
+[Cobalt](https://github.com/Lance5057/Tinkers-Compendium/wiki/Cobalt)
+
+[Ardite](https://github.com/Lance5057/Tinkers-Compendium/wiki/Ardite)
+
+[Manyullyn](https://github.com/Lance5057/Tinkers-Compendium/wiki/Manyullyn)
+
+[Iron](https://github.com/Lance5057/Tinkers-Compendium/wiki/Iron)
+
+[Pig Iron](https://github.com/Lance5057/Tinkers-Compendium/wiki/Pig_Iron)
+
+[Copper](https://github.com/Lance5057/Tinkers-Compendium/wiki/Copper)
+
+[Bronze](https://github.com/Lance5057/Tinkers-Compendium/wiki/Bronze)
+
+[Lead](https://github.com/Lance5057/Tinkers-Compendium/wiki/Lead)
+
+[Silver](https://github.com/Lance5057/Tinkers-Compendium/wiki/Silver)
+
+[Electrum](https://github.com/Lance5057/Tinkers-Compendium/wiki/Electrum)
+
+[Steel](https://github.com/Lance5057/Tinkers-Compendium/wiki/Steel)
+
 </details>
