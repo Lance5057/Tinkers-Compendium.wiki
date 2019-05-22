@@ -79,13 +79,33 @@
 
 <details><summary>Armor</summary>
 
+[Protection](https://github.com/Lance5057/Tinkers-Compendium/wiki/Protection)
+
+[Fire Protection](https://github.com/Lance5057/Tinkers-Compendium/wiki/Fire_Protection)
+
+[Projectile Protection](https://github.com/Lance5057/Tinkers-Compendium/wiki/Projectile_Protection)
+
+[Blast Protection](https://github.com/Lance5057/Tinkers-Compendium/wiki/Blast_Protection)
+
 </details>
 
 <details><summary>Head</summary>
 
+[Goggles](https://github.com/Lance5057/Tinkers-Compendium/wiki/Mod_Goggles)
+
+[NightVision](https://github.com/Lance5057/Tinkers-Compendium/wiki/NightVision)
+
+[Autofeed](https://github.com/Lance5057/Tinkers-Compendium/wiki/Autofeed)
+
+[Respiration](https://github.com/Lance5057/Tinkers-Compendium/wiki/Respiration)
+
 </details>
 
 <details><summary>Chest</summary>
+
+[Dead Man's Switch](https://github.com/Lance5057/Tinkers-Compendium/wiki/DeadMansSwitch)
+
+[Heart Containers](https://github.com/Lance5057/Tinkers-Compendium/wiki/Heart_Containers)
 
 </details>
 
@@ -94,5 +114,11 @@
 </details>
 
 <details><summary>Feet</summary>
+
+[Frost Walker](https://github.com/Lance5057/Tinkers-Compendium/wiki/Frost_Walker)
+
+[Fire Walker](https://github.com/Lance5057/Tinkers-Compendium/wiki/Fire Walker)
+
+[Glowing](https://github.com/Lance5057/Tinkers-Compendium/wiki/Glowing)
 
 </details>
