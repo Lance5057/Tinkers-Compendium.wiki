@@ -1,7 +1,8 @@
 ## [Home](https://github.com/Lance5057/Tinkers-Defense/wiki)
 
 
-<details><summary>## Materials</summary>
+## <details><summary>Materials</summary>
+
 [Quick Reference](https://github.com/Lance5057/Tinkers-Defense/wiki/Material-Quick-Reference)
 
 
