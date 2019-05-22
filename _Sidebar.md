@@ -2,7 +2,7 @@
 
 
 ## <details><summary>Materials</summary>
-
+<p>
 [Quick Reference](https://github.com/Lance5057/Tinkers-Defense/wiki/Material-Quick-Reference)
 
 
