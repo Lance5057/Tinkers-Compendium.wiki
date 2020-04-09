@@ -1,7 +1,9 @@
 # Aeonsteel
 ### Material Info 
 
-Melting Temp: 500### Tools and Weapons 
+Melting Temp: 500
+
+### Tools and Weapons 
 
 #### Head 
 

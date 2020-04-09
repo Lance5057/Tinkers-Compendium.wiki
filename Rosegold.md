@@ -1,7 +1,9 @@
 # Rosegold
 ### Material Info 
 
-Melting Temp: 300### Tools and Weapons 
+Melting Temp: 300
+
+### Tools and Weapons 
 
 #### Head 
 

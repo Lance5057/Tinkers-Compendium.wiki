@@ -1,7 +1,9 @@
 # Queensgold
 ### Material Info 
 
-Melting Temp: 400### Tools and Weapons 
+Melting Temp: 400
+
+### Tools and Weapons 
 
 #### Head 
 
